@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Project Details - Web Development Portfolio">
+    <title>Project Details - ELAGAMY Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- GSAP Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Light Animation Path -->
+            <div class="navbar-light-path" id="navbarLightPath">
+                <svg viewBox="0 0 1400 80" preserveAspectRatio="none">
+                    <path d="M 40 40 L 1360 40 L 1360 40 L 40 40" />
+                </svg>
+            </div>
+            <a href="index.html" class="logo">
+                <div class="logo-x" id="logoX">X</div>
+                <span>ELAGAMY</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Project Details Section -->
+    <section class="section project-details" style="padding-top: 120px;">
+        <div class="project-details-header">
+            <h1 id="projectTitle">Project Title</h1>
+            <p id="projectSubtitle" style="color: var(--text-light); font-size: 1.2rem; margin-top: 1rem;"></p>
+        </div>
+
+        <img id="projectImage" src="assets/images/project1.jpg" alt="Project Image" class="project-details-image" onerror="this.src='https://via.placeholder.com/900x500/2563eb/ffffff?text=Project+Image'">
+
+        <div class="project-details-content">
+            <h2>Project Overview</h2>
+            <p id="projectOverview">
+                This is a detailed description of the project. It showcases the features, 
+                technologies used, and the development process.
+            </p>
+
+            <h2>Technologies Used</h2>
+            <div class="project-tech" id="projectTech">
+                <!-- Technology tags will be inserted here by JavaScript -->
+            </div>
+
+            <h2>Key Features</h2>
+            <ul id="projectFeatures" style="line-height: 2; margin-left: 2rem; color: var(--text-light);">
+                <!-- Features will be inserted here by JavaScript -->
+            </ul>
+
+            <h2>Project Details</h2>
+            <div id="projectDetails">
+                <p>
+                    Detailed information about the project, including challenges faced, 
+                    solutions implemented, and the final outcome.
+                </p>
+            </div>
+
+            <div style="margin-top: 3rem; text-align: center;">
+                <a href="projects.html" class="btn btn-primary">Back to Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="services.html">Services</a>
+                <a href="skills.html">Skills</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2025 ELAGAMY. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Project data
+        const projects = {
+            1: {
+                title: "E-Commerce Platform",
+                subtitle: "Full-featured online shopping experience",
+                image: "assets/images/project1.jpg",
+                overview: "A comprehensive e-commerce platform that provides a seamless shopping experience for customers. The platform includes product catalog, shopping cart, secure payment processing, order management, and a complete admin dashboard for managing products, orders, and customers.",
+                technologies: ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL", "Stripe API"],
+                features: [
+                    "User authentication and registration",
+                    "Product catalog with search and filters",
+                    "Shopping cart and checkout process",
+                    "Secure payment integration",
+                    "Order tracking and history",
+                    "Admin dashboard for management",
+                    "Responsive design for all devices"
+                ],
+                details: "This project was built to demonstrate full-stack web development skills. I implemented a secure authentication system, integrated payment processing, and created an intuitive admin interface. The platform handles inventory management, order processing, and customer data securely."
+            },
+            2: {
+                title: "Task Management App",
+                subtitle: "Collaborative project management solution",
+                image: "assets/images/project2.jpg",
+                overview: "A modern task management application designed for teams to collaborate effectively. Features include real-time updates, task assignment, progress tracking, and team communication tools.",
+                technologies: ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL", "WebSockets"],
+                features: [
+                    "Real-time task updates",
+                    "Team collaboration features",
+                    "Task assignment and prioritization",
+                    "Progress tracking and analytics",
+                    "File attachments and comments",
+                    "Notification system",
+                    "Mobile-responsive interface"
+                ],
+                details: "Built with a focus on user experience and real-time collaboration. The application uses WebSockets for instant updates and provides a clean, intuitive interface for managing complex projects."
+            },
+            3: {
+                title: "Restaurant Website",
+                subtitle: "Beautiful dining experience online",
+                image: "assets/images/project3.jpg",
+                overview: "An elegant restaurant website featuring an online menu, reservation system, photo gallery, and customer reviews. Designed to showcase the restaurant's ambiance and make it easy for customers to make reservations.",
+                technologies: ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL"],
+                features: [
+                    "Interactive online menu",
+                    "Table reservation system",
+                    "Photo gallery",
+                    "Customer reviews section",
+                    "Contact information and map",
+                    "Social media integration",
+                    "Fully responsive design"
+                ],
+                details: "Created with attention to visual appeal and user experience. The website effectively communicates the restaurant's brand and makes it simple for customers to explore the menu and make reservations."
+            },
+            4: {
+                title: "Blog Platform",
+                subtitle: "Modern content management system",
+                image: "assets/images/project4.jpg",
+                overview: "A feature-rich blog platform with a powerful content management system. Includes rich text editing, categories, tags, comments, and SEO optimization features.",
+                technologies: ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL"],
+                features: [
+                    "Rich text editor",
+                    "Category and tag system",
+                    "Comment system with moderation",
+                    "SEO optimization",
+                    "Search functionality",
+                    "User authentication",
+                    "Admin panel for content management"
+                ],
+                details: "Built with SEO best practices in mind. The platform provides an easy-to-use interface for content creators while ensuring fast loading times and excellent search engine visibility."
+            },
+            5: {
+                title: "Analytics Dashboard",
+                subtitle: "Data visualization and insights",
+                image: "assets/images/project5.jpg",
+                overview: "An interactive analytics dashboard that provides comprehensive data visualization, real-time metrics, and detailed reporting capabilities for business intelligence.",
+                technologies: ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL", "Chart.js"],
+                features: [
+                    "Interactive charts and graphs",
+                    "Real-time data updates",
+                    "Customizable reports",
+                    "Data export functionality",
+                    "Multiple data sources",
+                    "User-friendly interface",
+                    "Responsive design"
+                ],
+                details: "Designed to make complex data easily understandable. The dashboard provides actionable insights through beautiful visualizations and intuitive navigation."
+            },
+            6: {
+                title: "Portfolio Website",
+                subtitle: "Showcasing professional work",
+                image: "assets/images/project6.jpg",
+                overview: "A stunning portfolio website with smooth animations, modern design, and excellent user experience. Built to showcase professional work and skills effectively.",
+                technologies: ["HTML5", "CSS3", "JavaScript"],
+                features: [
+                    "Smooth animations and transitions",
+                    "Responsive design",
+                    "Project showcase gallery",
+                    "Contact form",
+                    "Skills visualization",
+                    "Modern UI/UX design",
+                    "Fast loading times"
+                ],
+                details: "Created with a focus on visual appeal and performance. The website effectively presents professional work while maintaining excellent user experience across all devices."
+            }
+        };
+
+        // Load project details based on URL parameter
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const projectId = urlParams.get('id') || '1';
+            const project = projects[projectId] || projects[1];
+
+            // Update page content
+            document.getElementById('projectTitle').textContent = project.title;
+            document.getElementById('projectSubtitle').textContent = project.subtitle;
+            document.getElementById('projectImage').src = project.image;
+            document.getElementById('projectOverview').textContent = project.overview;
+            document.getElementById('projectDetails').innerHTML = '<p>' + project.details + '</p>';
+
+            // Add technologies
+            const techContainer = document.getElementById('projectTech');
+            techContainer.innerHTML = '';
+            project.technologies.forEach(tech => {
+                const tag = document.createElement('span');
+                tag.className = 'tech-tag';
+                tag.textContent = tech;
+                techContainer.appendChild(tag);
+            });
+
+            // Add features
+            const featuresContainer = document.getElementById('projectFeatures');
+            featuresContainer.innerHTML = '';
+            project.features.forEach(feature => {
+                const li = document.createElement('li');
+                li.textContent = feature;
+                featuresContainer.appendChild(li);
+            });
+        });
+    </script>
+</body>
+</html>
+

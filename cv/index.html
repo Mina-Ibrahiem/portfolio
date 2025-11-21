@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Portfolio Website - Web Developer">
+    <title>ELAGAMY - Web Developer | Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- GSAP Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Light Animation Path -->
+            <div class="navbar-light-path" id="navbarLightPath">
+                <svg viewBox="0 0 1400 80" preserveAspectRatio="none">
+                    <path d="M 40 40 L 1360 40 L 1360 40 L 40 40" />
+                </svg>
+            </div>
+            <a href="index.html" class="logo">
+                <div class="logo-x" id="logoX">X</div>
+                <span>ELAGAMY</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Floating Particles -->
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <h1>Ahmed Elagamy</h1>
+            <p class="job-title">Web Developer / Software Engineer</p>
+            <p>
+                Creating beautiful, functional, and responsive web experiences that combine 
+                modern design with robust functionality. Passionate about clean code and 
+                exceptional user experiences.
+            </p>
+            <div class="hero-buttons">
+                <a href="assets/cv.pdf" class="btn btn-primary" id="downloadCVBtn">Download CV</a>
+                <a href="projects.html" class="btn btn-secondary">View Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="services.html">Services</a>
+                <a href="skills.html">Skills</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2025 ELAGAMY. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
